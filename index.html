@@ -1,0 +1,372 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="StayHome: descubre alojamientos vacacionales para tus próximas vacaciones.">
+
+    <title>StayHome | Alquiler Vacacional</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <!-- Estilos personalizados -->
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+    <!-- =====================================
+         BARRA DE NAVEGACIÓN
+    ====================================== -->
+
+    <nav class="navbar navbar-expand-lg navbar-dark">
+
+        <div class="container">
+
+            <a class="navbar-brand fw-bold" href="index.html">
+                StayHome.
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menuPrincipal"
+                aria-controls="menuPrincipal"
+                aria-expanded="false"
+                aria-label="Mostrar navegación">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">
+                            Inicio
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="nosotros.html">
+                            Sobre nosotros
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="productos.html">
+                            Alojamientos
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="contacto.html">
+                            Contáctanos
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#sitios-interes">
+                            Sitios de interés
+                        </a>
+                    </li>
+
+                    <li class="nav-item ms-lg-2">
+                        <button class="btn btn-outline-light"
+                            type="button"
+                            data-bs-toggle="modal"
+                            data-bs-target="#modalLogin">
+                            Iniciar sesión
+                        </button>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <!-- =====================================
+         SECCIÓN PRINCIPAL - HERO
+    ====================================== -->
+
+    <main>
+
+        <section class="hero-section">
+
+            <div class="hero-overlay"></div>
+
+            <div class="container hero-content">
+
+                <div class="row align-items-center">
+
+                    <div class="col-lg-8">
+
+                        <span class="hero-label">
+                            DESCUBRE TU PRÓXIMO DESTINO
+                        </span>
+
+                        <h1>
+                            Tu próximo descanso
+                            <br>
+                            comienza aquí.
+                        </h1>
+
+                        <p class="hero-description">
+                            Encuentra alojamientos únicos, disfruta
+                            nuevos destinos y vive experiencias
+                            inolvidables con StayHome.
+                        </p>
+
+                        <a href="productos.html"
+                            class="btn btn-hero btn-lg">
+                            Explorar alojamientos
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             PRESENTACIÓN DE LA EMPRESA
+        ====================================== -->
+
+        <section class="about-preview container py-5">
+
+            <div class="row align-items-center g-4">
+
+                <div class="col-lg-6">
+
+                    <span class="section-label">
+                        CONOCE STAYHOME
+                    </span>
+
+                    <h2>
+                        Espacios pensados para disfrutar.
+                    </h2>
+
+                    <p>
+                        En StayHome conectamos a viajeros con
+                        alojamientos que ofrecen comodidad,
+                        tranquilidad y experiencias diferentes.
+                    </p>
+
+                    <p>
+                        Nuestro propósito es facilitar la búsqueda
+                        de espacios ideales para descansar y conocer
+                        nuevos lugares.
+                    </p>
+
+                    <a href="nosotros.html" class="btn btn-primary">
+                        Conócenos
+                    </a>
+
+                </div>
+
+                <div class="col-lg-6">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1000"
+                        class="img-fluid about-image"
+                        alt="Interior moderno de un alojamiento vacacional">
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             SITIOS DE INTERÉS
+        ====================================== -->
+
+        <section id="sitios-interes" class="interest-section py-5">
+
+            <div class="container text-center">
+
+                <span class="section-label">
+                    EXPLORA Y DESCUBRE
+                </span>
+
+                <h2 class="mb-4">
+                    Sitios de interés
+                </h2>
+
+                <div class="row justify-content-center g-4">
+
+                    <div class="col-md-4">
+
+                        <div class="interest-card">
+
+                            <h5>Colombia Travel</h5>
+
+                            <p>
+                                Descubre destinos turísticos de Colombia.
+                            </p>
+
+                            <a href="https://www.colombia.travel/es"
+                                target="_blank"
+                                rel="noopener noreferrer">
+                                Visitar sitio
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-md-4">
+
+                        <div class="interest-card">
+
+                            <h5>Medellín Travel</h5>
+
+                            <p>
+                                Conoce los atractivos turísticos de Medellín.
+                            </p>
+
+                            <a href="https://www.medellin.travel/"
+                                target="_blank"
+                                rel="noopener noreferrer">
+                                Visitar sitio
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =====================================
+         MODAL DE INICIO DE SESIÓN
+    ====================================== -->
+
+    <div class="modal fade" id="modalLogin" tabindex="-1"
+        aria-labelledby="tituloModalLogin" aria-hidden="true">
+
+        <div class="modal-dialog modal-dialog-centered">
+
+            <div class="modal-content">
+
+                <div class="modal-header">
+
+                    <h5 class="modal-title" id="tituloModalLogin">
+                        Iniciar sesión
+                    </h5>
+
+                    <button type="button" class="btn-close"
+                        data-bs-dismiss="modal"
+                        aria-label="Cerrar">
+                    </button>
+
+                </div>
+
+                <div class="modal-body">
+
+                    <form id="formLogin">
+
+                        <div class="mb-3">
+
+                            <label for="usuario" class="form-label">
+                                Usuario
+                            </label>
+
+                            <input type="text" class="form-control"
+                                id="usuario"
+                                placeholder="Ingrese su usuario"
+                                required>
+
+                        </div>
+
+                        <div class="mb-3">
+
+                            <label for="contrasena" class="form-label">
+                                Contraseña
+                            </label>
+
+                            <input type="password" class="form-control"
+                                id="contrasena"
+                                placeholder="Ingrese su contraseña"
+                                required>
+
+                        </div>
+
+                        <button type="submit"
+                            class="btn btn-primary w-100">
+                            Ingresar
+                        </button>
+
+                    </form>
+
+                    <p class="text-center mt-3 mb-0">
+                        ¿No tienes una cuenta?
+                        <a href="registro.html">
+                            Regístrate aquí
+                        </a>
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- =====================================
+         PIE DE PÁGINA
+    ====================================== -->
+
+    <footer class="footer text-center py-4">
+
+        <div class="container">
+
+            <h5>StayHome.</h5>
+
+            <p class="mb-1">
+                Encuentra tu próximo destino vacacional.
+            </p>
+
+            <small>
+                © 2026 StayHome. Todos los derechos reservados.
+            </small>
+
+        </div>
+
+    </footer>
+
+
+    <!-- BOOTSTRAP JAVASCRIPT -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+    <!-- JAVASCRIPT PERSONALIZADO -->
+
+    <script src="js/funciones.js"></script>
+
+</body>
+</html>

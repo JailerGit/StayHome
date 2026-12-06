@@ -1,0 +1,518 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Explora los alojamientos vacacionales disponibles en StayHome.">
+
+    <title>Alojamientos | StayHome</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <!-- Estilos personalizados -->
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+    <!-- NAVEGACIÓN -->
+
+    <nav class="navbar navbar-expand-lg navbar-dark">
+
+        <div class="container">
+
+            <a class="navbar-brand fw-bold" href="index.html">
+                StayHome.
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menuPrincipal"
+                aria-controls="menuPrincipal"
+                aria-expanded="false"
+                aria-label="Mostrar navegación">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Inicio</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="nosotros.html">Sobre nosotros</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="productos.html">Alojamientos</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="contacto.html">Contáctanos</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#sitios-interes">
+                            Sitios de interés
+                        </a>
+                    </li>
+
+                    <li class="nav-item ms-lg-2">
+                        <button class="btn btn-outline-light"
+                            type="button"
+                            data-bs-toggle="modal"
+                            data-bs-target="#modalLogin">
+                            Iniciar sesión
+                        </button>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <!-- ENCABEZADO -->
+
+    <section class="products-hero">
+
+        <div class="container text-center">
+
+            <span class="section-label">
+                DESCUBRE TU PRÓXIMO DESTINO
+            </span>
+
+            <h1>Alojamientos para cada experiencia</h1>
+
+            <p>
+                Encuentra espacios ideales para descansar,
+                compartir y disfrutar tus viajes.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- CATÁLOGO -->
+
+    <section class="container py-5">
+
+        <div class="text-center mb-5">
+
+            <span class="section-label">
+                NUESTROS ESPACIOS
+            </span>
+
+            <h2>Explora nuestros alojamientos</h2>
+
+            <p class="text-secondary">
+                Conoce algunas de las opciones disponibles en StayHome.
+            </p>
+
+        </div>
+
+
+        <div class="row g-4">
+
+            <!-- ALOJAMIENTO 1 -->
+
+            <div class="col-12 col-md-6 col-lg-4">
+
+                <div class="card accommodation-card h-100">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=900"
+                        class="card-img-top"
+                        alt="Casa vacacional moderna con piscina">
+
+                    <div class="card-body">
+
+                        <span class="accommodation-location">
+                            Medellín, Antioquia
+                        </span>
+
+                        <h5 class="card-title mt-2">
+                            Casa moderna con piscina
+                        </h5>
+
+                        <p class="card-text">
+                            Espacio amplio y moderno, ideal para
+                            disfrutar de una estadía tranquila.
+                        </p>
+
+                        <div class="accommodation-details">
+                            <span>4 huéspedes</span>
+                            <span>2 habitaciones</span>
+                        </div>
+
+                    </div>
+
+                    <div class="card-footer">
+                        <span class="price-label">Desde</span>
+                        <strong>$250.000 / noche</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ALOJAMIENTO 2 -->
+
+            <div class="col-12 col-md-6 col-lg-4">
+
+                <div class="card accommodation-card h-100">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=900"
+                        class="card-img-top"
+                        alt="Interior de alojamiento elegante">
+
+                    <div class="card-body">
+
+                        <span class="accommodation-location">
+                            Guatapé, Antioquia
+                        </span>
+
+                        <h5 class="card-title mt-2">
+                            Cabaña con vista al lago
+                        </h5>
+
+                        <p class="card-text">
+                            Un lugar rodeado de naturaleza para
+                            descansar y disfrutar del paisaje.
+                        </p>
+
+                        <div class="accommodation-details">
+                            <span>5 huéspedes</span>
+                            <span>3 habitaciones</span>
+                        </div>
+
+                    </div>
+
+                    <div class="card-footer">
+                        <span class="price-label">Desde</span>
+                        <strong>$320.000 / noche</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ALOJAMIENTO 3 -->
+
+            <div class="col-12 col-md-6 col-lg-4">
+
+                <div class="card accommodation-card h-100">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=900"
+                        class="card-img-top"
+                        alt="Casa vacacional con diseño contemporáneo">
+
+                    <div class="card-body">
+
+                        <span class="accommodation-location">
+                            Santa Marta, Magdalena
+                        </span>
+
+                        <h5 class="card-title mt-2">
+                            Casa cerca de la playa
+                        </h5>
+
+                        <p class="card-text">
+                            Alojamiento cómodo para disfrutar
+                            del clima y los paisajes del Caribe.
+                        </p>
+
+                        <div class="accommodation-details">
+                            <span>6 huéspedes</span>
+                            <span>3 habitaciones</span>
+                        </div>
+
+                    </div>
+
+                    <div class="card-footer">
+                        <span class="price-label">Desde</span>
+                        <strong>$280.000 / noche</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ALOJAMIENTO 4 -->
+
+            <div class="col-12 col-md-6 col-lg-4">
+
+                <div class="card accommodation-card h-100">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=900"
+                        class="card-img-top"
+                        alt="Interior de casa vacacional">
+
+                    <div class="card-body">
+
+                        <span class="accommodation-location">
+                            Eje Cafetero, Colombia
+                        </span>
+
+                        <h5 class="card-title mt-2">
+                            Casa campestre
+                        </h5>
+
+                        <p class="card-text">
+                            Un espacio rodeado de zonas verdes
+                            para compartir y descansar.
+                        </p>
+
+                        <div class="accommodation-details">
+                            <span>8 huéspedes</span>
+                            <span>4 habitaciones</span>
+                        </div>
+
+                    </div>
+
+                    <div class="card-footer">
+                        <span class="price-label">Desde</span>
+                        <strong>$350.000 / noche</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ALOJAMIENTO 5 -->
+
+            <div class="col-12 col-md-6 col-lg-4">
+
+                <div class="card accommodation-card h-100">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=900"
+                        class="card-img-top"
+                        alt="Apartamento moderno y luminoso">
+
+                    <div class="card-body">
+
+                        <span class="accommodation-location">
+                            Cartagena, Bolívar
+                        </span>
+
+                        <h5 class="card-title mt-2">
+                            Apartamento moderno
+                        </h5>
+
+                        <p class="card-text">
+                            Una alternativa práctica y cómoda
+                            para conocer la ciudad.
+                        </p>
+
+                        <div class="accommodation-details">
+                            <span>3 huéspedes</span>
+                            <span>2 habitaciones</span>
+                        </div>
+
+                    </div>
+
+                    <div class="card-footer">
+                        <span class="price-label">Desde</span>
+                        <strong>$220.000 / noche</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ALOJAMIENTO 6 -->
+
+            <div class="col-12 col-md-6 col-lg-4">
+
+                <div class="card accommodation-card h-100">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=900"
+                        class="card-img-top"
+                        alt="Casa vacacional rodeada de naturaleza">
+
+                    <div class="card-body">
+
+                        <span class="accommodation-location">
+                            Jardín, Antioquia
+                        </span>
+
+                        <h5 class="card-title mt-2">
+                            Refugio de montaña
+                        </h5>
+
+                        <p class="card-text">
+                            Un alojamiento para desconectarse
+                            y disfrutar de la tranquilidad.
+                        </p>
+
+                        <div class="accommodation-details">
+                            <span>4 huéspedes</span>
+                            <span>2 habitaciones</span>
+                        </div>
+
+                    </div>
+
+                    <div class="card-footer">
+                        <span class="price-label">Desde</span>
+                        <strong>$190.000 / noche</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- INVITACIÓN -->
+
+    <section class="products-invitation py-5">
+
+        <div class="container text-center">
+
+            <h2>Tu próximo destino comienza aquí</h2>
+
+            <p>
+                Explora nuestras opciones y encuentra el espacio
+                ideal para tu próximo viaje.
+            </p>
+
+            <a href="contacto.html" class="btn btn-primary mt-3">
+                Contáctanos
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- MODAL DE INICIO DE SESIÓN -->
+
+    <div class="modal fade" id="modalLogin" tabindex="-1"
+        aria-labelledby="tituloModalLogin" aria-hidden="true">
+
+        <div class="modal-dialog modal-dialog-centered">
+
+            <div class="modal-content">
+
+                <div class="modal-header">
+
+                    <h5 class="modal-title" id="tituloModalLogin">
+                        Iniciar sesión
+                    </h5>
+
+                    <button type="button" class="btn-close"
+                        data-bs-dismiss="modal"
+                        aria-label="Cerrar">
+                    </button>
+
+                </div>
+
+                <div class="modal-body">
+
+                    <form id="formLogin">
+
+                        <div class="mb-3">
+
+                            <label for="usuario" class="form-label">
+                                Usuario
+                            </label>
+
+                            <input type="text" class="form-control"
+                                id="usuario"
+                                placeholder="Ingrese su usuario"
+                                required>
+
+                        </div>
+
+                        <div class="mb-3">
+
+                            <label for="contrasena" class="form-label">
+                                Contraseña
+                            </label>
+
+                            <input type="password" class="form-control"
+                                id="contrasena"
+                                placeholder="Ingrese su contraseña"
+                                required>
+
+                        </div>
+
+                        <button type="submit"
+                            class="btn btn-primary w-100">
+                            Ingresar
+                        </button>
+
+                    </form>
+
+                    <p class="text-center mt-3 mb-0">
+                        ¿No tienes una cuenta?
+                        <a href="registro.html">Regístrate aquí</a>
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- PIE DE PÁGINA -->
+
+    <footer class="footer text-center py-4">
+
+        <div class="container">
+
+            <h5>StayHome.</h5>
+
+            <p class="mb-1">
+                Encuentra tu próximo destino vacacional.
+            </p>
+
+            <small>
+                © 2026 StayHome. Todos los derechos reservados.
+            </small>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+    <script src="js/funciones.js"></script>
+
+</body>
+</html>

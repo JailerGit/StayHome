@@ -1,0 +1,197 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contáctanos | StayHome</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <!-- Menú de navegación -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">StayHome</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="nosotros.html">Sobre nosotros</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="productos.html">Alojamientos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="contacto.html">Contáctanos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#sitios-interes">Sitios de interés</a>
+                    </li>
+                    <li class="nav-item ms-lg-3">
+                        <button class="btn btn-accent" data-bs-toggle="modal" data-bs-target="#modalLogin">
+                            Iniciar sesión
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Encabezado -->
+    <header class="contact-hero">
+        <div class="container text-center">
+            <h1>Contáctanos</h1>
+            <p>Estamos aquí para resolver tus dudas y atender tus solicitudes.</p>
+        </div>
+    </header>
+
+    <!-- Formulario de contacto -->
+    <section class="container py-5">
+        <div class="row g-5 align-items-start">
+
+            <div class="col-lg-5">
+                <h2>Hablemos</h2>
+                <p>
+                    Si necesitas información sobre nuestros alojamientos
+                    o tienes alguna pregunta, puedes comunicarte con
+                    nosotros mediante el siguiente formulario.
+                </p>
+
+                <div class="contact-info-card mt-4">
+                    <h5>Información de contacto</h5>
+                    <p><strong>Correo:</strong> jailerzapata4@gmail.com</p>
+                    <p><strong>Teléfono:</strong> +57 320 212 9996</p>
+                    <p><strong>Ubicación:</strong> Medellín, Colombia</p>
+                </div>
+
+                <img
+                    src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=900"
+                    alt="Persona utilizando un computador para comunicarse"
+                    class="img-fluid rounded-4 shadow mt-4">
+            </div>
+
+            <div class="col-lg-7">
+                <div class="contact-form-card">
+                    <h3 class="mb-4">Envíanos un mensaje</h3>
+
+                    <form id="formContacto">
+
+                        <div class="mb-3">
+                            <label for="nombreContacto" class="form-label">Nombre completo</label>
+                            <input
+                                type="text"
+                                class="form-control"
+                                id="nombreContacto"
+                                placeholder="Escribe tu nombre"
+                                required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="correoContacto" class="form-label">Correo electrónico</label>
+                            <input
+                                type="email"
+                                class="form-control"
+                                id="correoContacto"
+                                placeholder="ejemplo@correo.com"
+                                required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="telefonoContacto" class="form-label">Teléfono</label>
+                            <input
+                                type="tel"
+                                class="form-control"
+                                id="telefonoContacto"
+                                placeholder="Escribe tu número de teléfono"
+                            >
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="asuntoContacto" class="form-label">Asunto</label>
+                            <select class="form-select" id="asuntoContacto" required>
+                                <option value="">Selecciona un asunto</option>
+                                <option value="Informacion">Información sobre alojamientos</option>
+                                <option value="Reservas">Consultas sobre reservas</option>
+                                <option value="Problemas">Reportar un problema</option>
+                                <option value="Otro">Otro</option>
+                            </select>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="mensajeContacto" class="form-label">Mensaje</label>
+                            <textarea
+                                class="form-control"
+                                id="mensajeContacto"
+                                rows="5"
+                                placeholder="Escribe tu mensaje..."
+                                required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-accent w-100">
+                            Enviar mensaje
+                        </button>
+
+                    </form>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Modal de inicio de sesión -->
+    <div class="modal fade" id="modalLogin" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title">Iniciar sesión</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+
+                <div class="modal-body">
+                    <form id="formLogin">
+                        <div class="mb-3">
+                            <label for="usuario" class="form-label">Usuario</label>
+                            <input type="text" class="form-control" id="usuario" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="contrasena" class="form-label">Contraseña</label>
+                            <input type="password" class="form-control" id="contrasena" required>
+                        </div>
+
+                        <button type="submit" class="btn btn-accent w-100">Ingresar</button>
+                    </form>
+
+                    <p class="text-center mt-3 mb-0">
+                        ¿No tienes cuenta?
+                        <a href="registro.html">Regístrate aquí</a>
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Pie de página -->
+    <footer class="main-footer text-center py-4">
+        <div class="container">
+            <p class="mb-0">© 2026 StayHome. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/funciones.js"></script>
+
+</body>
+</html>

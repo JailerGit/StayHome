@@ -1,0 +1,156 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro | StayHome</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <!-- Menú de navegación -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">StayHome</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="nosotros.html">Sobre nosotros</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="productos.html">Alojamientos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contacto.html">Contáctanos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#sitios-interes">Sitios de interés</a>
+                    </li>
+                    <li class="nav-item ms-lg-3">
+                        <a class="btn btn-accent" href="index.html">Volver al inicio</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Encabezado -->
+    <header class="register-hero">
+        <div class="container text-center">
+            <h1>Crear una cuenta</h1>
+            <p>Regístrate en StayHome y descubre nuevas opciones de alojamiento.</p>
+        </div>
+    </header>
+
+    <!-- Formulario de registro -->
+    <section class="container py-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-7 col-md-9">
+
+                <div class="register-form-card">
+                    <div class="text-center mb-4">
+                        <h2>Registro de usuario</h2>
+                        <p>Completa todos los campos para continuar.</p>
+                    </div>
+
+                    <form id="formRegistro">
+
+                        <div class="mb-3">
+                            <label for="nombreCompleto" class="form-label">Nombre completo</label>
+                            <input
+                                type="text"
+                                class="form-control"
+                                id="nombreCompleto"
+                                placeholder="Escribe tus nombres y apellidos"
+                                required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="documento" class="form-label">Documento de identidad</label>
+                            <input
+                                type="text"
+                                class="form-control"
+                                id="documento"
+                                placeholder="Escribe tu número de documento"
+                                required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="correoRegistro" class="form-label">Correo electrónico</label>
+                            <input
+                                type="email"
+                                class="form-control"
+                                id="correoRegistro"
+                                placeholder="ejemplo@correo.com"
+                                required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="usuarioRegistro" class="form-label">Nombre de usuario</label>
+                            <input
+                                type="text"
+                                class="form-control"
+                                id="usuarioRegistro"
+                                placeholder="Crea un nombre de usuario"
+                                required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="contrasenaRegistro" class="form-label">Contraseña</label>
+                            <input
+                                type="password"
+                                class="form-control"
+                                id="contrasenaRegistro"
+                                placeholder="Crea una contraseña"
+                                required>
+                        </div>
+
+                        <div class="mb-4">
+                            <label for="confirmarContrasena" class="form-label">Confirmar contraseña</label>
+                            <input
+                                type="password"
+                                class="form-control"
+                                id="confirmarContrasena"
+                                placeholder="Repite tu contraseña"
+                                required>
+                        </div>
+
+                        <button type="submit" class="btn btn-accent w-100">
+                            Crear cuenta
+                        </button>
+
+                    </form>
+
+                    <p class="text-center mt-4 mb-0">
+                        ¿Ya tienes una cuenta?
+                        <a href="index.html">Inicia sesión</a>
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Pie de página -->
+    <footer class="main-footer text-center py-4">
+        <div class="container">
+            <p class="mb-0">© 2026 StayHome. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/funciones.js"></script>
+
+</body>
+</html>
